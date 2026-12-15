@@ -410,10 +410,17 @@ src/com/javaconcepts/
 │      │             └── threadsafe/
 │      │                    └── copyonwritearraylist/
 │      ├── collectionspart4/
-│      │      ├── hashmap/
-│      │      └── linkedhashmap/
+│      │      └── hashmap/
 │      ├── collectionspart5/
+│      │      ├── linkedhashmap/
+│      │      ├── treemap/
+│      │      ├── sortedmap/
+│      │      └── navigablemap/
 │      ├── collectionspart6/
+│      │      ├── hashset/
+│      │      ├── threadsafe/
+│      │      ├── linkedhashset/
+│      │      └── treeset/
 │      └── collectionspart7/
 │             └── iterable/
 ├──  streams
